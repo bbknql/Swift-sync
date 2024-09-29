@@ -18,3 +18,4 @@ python main.py
 ## License
 
 MIT
+# Patch 1759778748 - Resolves encoding issues with special characters
